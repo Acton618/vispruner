@@ -1,0 +1,12 @@
+playground/data/
+grid_results/
+vispruner.egg-info/
+
+__pycache__/
+*.py[cod]
+*.log
+*.zip
+*.pt
+*.pth
+*.ckpt
+*.safetensors
